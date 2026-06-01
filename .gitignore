@@ -1,0 +1,32 @@
+# Local directory for Terraform clone/downloads
+.terraform/
+
+# Hide all local state files (These contain sensitive metadata and secrets)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*
+
+# Ignore all variable definitions files if they contain private passwords/tokens
+*.tfvars
+*.tfvars.json
+
+# Ignore override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# --- SECURITY PROTECTION ---
+# Ignore all SSH private and public keys generated during practice
+*.ppk
+*.pub
+*id_rsa*
+*ed25519*
+keys/
